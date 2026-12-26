@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="az"><head><meta charset="utf-8"><title>FitnessLab, Xətai</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap">
+<style>
+:root{color-scheme:light;--deep:#05302d;--ink:#0d1f1e}*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.5 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,figure{margin:0}h2{font-weight:600;font-stretch:115%;font-size:clamp(34px,5.4vw,76px);line-height:1;letter-spacing:-.035em}
+a{color:inherit;text-underline-offset:4px}img{display:block;width:100%;object-fit:cover}.w{padding-inline:max(3vw,18px)}
+.demo{padding-block:8px;font-size:14px;line-height:1.4;background:#e7eceb;color:#33413f}
+.hero{position:relative;height:min(82vh,860px);min-height:540px;background:#05201e;color:#fff;overflow:hidden;container-type:inline-size}
+.hero img{position:absolute;inset:0;height:100%;object-position:50% 45%;animation:in 1.6s cubic-bezier(.2,.7,.2,1)}@keyframes in{from{transform:scale(1.07)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#0008,#0000 26%,#0000 55%,#0216149c)}
+nav{position:relative;z-index:1;display:flex;gap:0 30px;padding-block:14px}nav a{display:flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}nav a:last-child{margin-left:auto}
+.name{position:absolute;z-index:1;left:0;right:0;bottom:0}.lead{position:relative;z-index:1;font-size:clamp(18px,1.5vw,22px);line-height:1.4;padding-top:2px}.name h1{font-weight:700;font-stretch:118%;font-size:16.6cqw;line-height:.86;letter-spacing:-.055em;white-space:nowrap;margin:.08em 0 .1em -.05em}
+form{display:grid;grid-template-columns:1.2fr 1.4fr .8fr 1.2fr auto;gap:0;border-bottom:1px solid #c9d2d0}form>div{padding:16px max(1.4vw,14px);border-right:1px solid #c9d2d0}form>div:first-child{padding-left:max(3vw,18px)}
+label{display:block;font-size:14px;color:#50605e}input,select{width:100%;height:40px;padding:0;border:0;background:transparent;color:var(--ink);font:600 19px Archivo,Arial,sans-serif;border-radius:0}input::placeholder{color:#82908e;font-weight:400}select{margin-left:-4px;cursor:pointer}
+button{border:0;background:var(--deep);color:#fff;font:600 18px Archivo,Arial,sans-serif;padding:0 max(3vw,24px);min-height:64px;cursor:pointer;transition:background .2s}button:hover{background:#0c5a53}
+:focus-visible{outline:3px solid #18a493;outline-offset:-3px}nav a:focus-visible{outline-offset:2px}#ok{padding-block:14px;font-size:16px}#ok:empty{display:none}
+.zal{padding-block:clamp(44px,6vw,96px) 0}.zal>p{font-size:clamp(20px,2.1vw,30px);line-height:1.35;max-width:31em;letter-spacing:-.01em}
+.ph{display:grid;grid-template-columns:2.1fr 1fr;gap:12px;margin-top:clamp(28px,4vw,60px)}.ph figure:nth-child(1) img{aspect-ratio:3/2}.ph figure:nth-child(2){align-self:end}.ph figure:nth-child(2) img{aspect-ratio:4/5}.ph figure:nth-child(3){grid-column:1/-1;display:grid;grid-template-columns:1fr 2.1fr;gap:12px;margin-top:20px}.ph figure:nth-child(3) img{aspect-ratio:21/10;order:2}.ph figure:nth-child(3) figcaption{align-self:end;padding:0 1em 4px 0}figcaption{padding-top:9px;font-size:16px;color:#43534f}
+.q{display:grid;grid-template-columns:1fr 2.1fr;gap:28px 12px;padding-block:clamp(64px,9vw,140px)}h2{font-size:clamp(28px,3vw,44px);line-height:1.08;letter-spacing:-.025em}.q dl>div{display:grid;grid-template-columns:1fr 1.3fr;gap:4px 24px;padding:15px 0;border-bottom:1px solid #d5dcda}.q dl>div:first-child{padding-top:4px}.q dt{font-weight:600}.q dd{color:#33433f}
+.s{display:grid;grid-template-columns:1fr 1fr;background:#e4ece9}.s img{height:100%;max-height:760px;object-position:50% 80%}.s>div{padding:clamp(32px,5vw,80px) max(3vw,18px);align-self:center}.s ul{list-style:none;padding:0;margin:26px 0 0}.s li{display:flex;justify-content:space-between;gap:16px;padding:7px 0;font-variant-numeric:tabular-nums}.s li.b{font-weight:700}.s li.b span:first-child::after{content:", bu gün"}
+.pr{display:grid;grid-template-columns:1fr 2.1fr;gap:28px 12px;padding-block:clamp(64px,9vw,140px)}.pr>div>p{margin-top:12px;max-width:22em;color:#43534f}.pr dl div{display:grid;grid-template-columns:1fr 1.3fr auto;gap:0 24px;padding:15px 0;border-bottom:1px solid #d5dcda}.pr dl div:first-child{padding-top:4px}.pr dt{font-weight:600}.pr dd{color:#33433f}.pr dd:last-child{color:var(--ink);white-space:nowrap}
+footer{background:var(--deep);color:#fff;padding-block:clamp(40px,5vw,72px)}footer .tel{display:inline-block;font-weight:600;font-stretch:112%;font-size:clamp(32px,6.6vw,104px);line-height:1.1;letter-spacing:-.04em;text-decoration:none;white-space:nowrap}footer .tel:hover{text-decoration:underline;text-decoration-thickness:3px}footer p{margin-top:18px;color:#cfe0dd}
+.bar{display:none}
+@media(max-width:820px){
+.hero img{object-position:50% 0}.hero{height:calc(100svh - 150px);min-height:440px;max-height:720px}nav{gap:0 18px;font-size:16px}.lead{padding-top:10px;max-width:21em}.lead span{display:block}.name h1{font-size:15.7cqw}
+form{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}form>div{border-bottom:1px solid #c9d2d0;padding:12px 8px 8px 18px}form>div:first-child,form>div:nth-child(4),button{grid-column:1/-1}form>div:nth-child(odd){border-right:0}
+.ph{display:flex;gap:10px;margin-inline:-18px;padding-inline:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:18px;scrollbar-width:none}.ph::-webkit-scrollbar{display:none}.ph figure:nth-child(n){flex:0 0 78%;max-width:420px;display:block;margin:0;scroll-snap-align:start;align-self:start}.ph figure:nth-child(n) img{aspect-ratio:4/5}.ph figure:nth-child(3) figcaption{padding:9px 0 0}
+.q,.pr,.s{grid-template-columns:minmax(0,1fr)}.q dl>div{grid-template-columns:minmax(0,1fr)}.s img{aspect-ratio:1;max-height:520px}.pr dl div{grid-template-columns:minmax(0,1fr) auto}.pr dd:nth-child(2){grid-row:2}
+footer{padding-bottom:112px}.bar{position:fixed;z-index:5;inset:auto 0 0;display:grid;grid-template-columns:1fr 1fr;background:#fff;border-top:1px solid #c9d2d0;padding-bottom:env(safe-area-inset-bottom);transform:translateY(110%);transition:transform .25s}.bar.on{transform:none}.bar a{display:grid;place-items:center;min-height:56px;font-weight:600;text-decoration:none}.bar a+a{background:var(--deep);color:#fff}
+}
+@media(max-height:500px){.lead{visibility:hidden}.hero{min-height:0;height:calc(100svh - 36px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero img{animation:none}button{transition:none}}
+</style></head><body>
+<p class="demo w">Saytlı Web Dev-in təklif nümunəsi, FitnessLab-ın rəsmi saytı deyil. Fotolar nümunədir, yerinə zalın öz fotoları qoyulacaq.</p>
+<header class="hero"><picture><source media="(max-width:820px)" srcset="https://images.unsplash.com/photo-1710739513833-48b074290a8e?fm=jpg&q=74&w=900&h=1400&fit=crop"><img src="https://images.unsplash.com/photo-1710739513833-48b074290a8e?fm=jpg&q=74&w=2000&h=1333&fit=crop" alt="Hovuzda kəpənək üsulu ilə üzən idmançı" fetchpriority="high"></picture>
+<nav class="w" aria-label="Əsas"><a href="#zal">Zal</a><a href="#sauna">Sauna</a><a href="#abune">Abunə</a><a href="#elaqe" style="white-space:nowrap">+994 50 400 31 35</a></nav>
+<p class="lead w">Xətaidə idman zalı, hovuz və sauna. <span id="now"></span></p><div class="name w"><h1>FitnessLab</h1></div></header>
+<form id="f" novalidate aria-label="İlk gəlişə yazıl"><div><label for="ad">Adınız</label><input id="ad" autocomplete="given-name" maxlength="40" placeholder="Məsələn, Elvin"></div><div><label for="gun">Gün</label><select id="gun"></select></div><div><label for="saat">Saat</label><select id="saat"></select></div><div><label for="pk">Nə üçün</label><select id="pk"><option>Zal</option><option>Zal və hovuz</option><option>Fərdi məşqçi</option></select></div><button>İlk gəlişə yazıl</button></form><p id="ok" class="w" role="status"></p>
+<main><section class="zal w" id="zal"><p>Zal, hovuz və sauna bir yerdədir. Səhər altıda açılır, işdən qabaq gəlib məşq etmək olur.</p>
+<div class="ph" tabindex="0" role="region" aria-label="Zalın fotoları"><figure><img src="https://images.unsplash.com/photo-1758875569612-94d5e0f1a35f?fm=jpg&q=74&w=1600&h=1067&fit=crop" alt="Zalda iplə məşq" loading="lazy"><figcaption>Zal, məşqçi ilə və ya sərbəst</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1761839258420-5c3e2f2e2a74?fm=jpg&q=74&w=1000&h=1250&fit=crop" alt="Ştanqa ilə oturub-qalxma" loading="lazy"><figcaption>Sərbəst çəkilər</figcaption></figure><figure><img src="https://images.unsplash.com/photo-1782958995190-75701221aab4?fm=jpg&q=74&w=1500&h=1000&fit=crop" alt="Hovuz" loading="lazy"><figcaption>Hovuz</figcaption></figure></div></section>
+<section class="q w"><h2>İlk dəfə gəlirsiniz?</h2><dl><div><dt>Dəsmal gətirim?</dt><dd>Lazım deyil, zal pulsuz verir.</dd></div><div><dt>Duş və fen var?</dt><dd>Var, ikisi də.</dd></div><div><dt>Məşqçi olacaq?</dt><dd>Zalda məşqçilər var. Fərdi məşq istəyirsinizsə, yazılanda seçin.</dd></div><div><dt>Metrodan uzaqdır?</dt><dd>Xətai metrosundan 300 metr.</dd></div><div><dt>Maşını hara qoyum?</dt><dd>Zalın parkinqi var.</dd></div></dl></section>
+<section class="s" id="sauna"><img src="https://images.unsplash.com/photo-1786799966417-bead801334e7?fm=jpg&q=74&w=900&h=1200&fit=crop" alt="Taxta sauna, skamyada dəsmal" loading="lazy"><div><h2>İş saatları</h2><ul id="h"></ul></div></section>
+<section class="pr w" id="abune"><div><h2>Abunə</h2><p>Paketlər nümunədir, zalın öz paketləri və qiymətləri yazılacaq.</p></div><dl><div><dt>Bir gəliş</dt><dd>Zal, duş, dəsmal</dd><dd>___ ₼</dd></div><div><dt>1 ay, zal</dt><dd>Bütün iş saatlarında</dd><dd>___ ₼</dd></div><div><dt>1 ay, zal və hovuz</dt><dd>Sauna ilə birlikdə</dd><dd>___ ₼</dd></div><div><dt>Fərdi məşqçi</dt><dd>Bir məşq</dd><dd>___ ₼</dd></div></dl></section></main>
+<footer class="w" id="elaqe"><a class="tel" href="tel:+994504003135">+994 50 400 31 35</a><p>Fazail Bayramov küçəsi, Xətai, Bakı<br>Instagram: fitnesslab_baku</p></footer>
+<div class="bar" id="bar"><a href="tel:+994504003135">Zəng et</a><a href="#f">Yazıl</a></div>
+<script>
+{
+const $=i=>document.getElementById(i),D=['Bazar','Bazar ertəsi','Çərşənbə axşamı','Çərşənbə','Cümə axşamı','Cümə','Şənbə'];
+const b=new Date(Date.now()+4*36e5),d=b.getUTCDay(),h=b.getUTCHours();
+$('now').textContent=!d?'':h>=6&&h<23?'Bu gün 23:00-a qədər açıqdır.':'İndi bağlıdır, 06:00-da açılır.';if(d==6&&h>=23)$('now').textContent='İndi bağlıdır.';
+for(const i of[1,2,3,4,5,6,0]){const l=document.createElement('li');for(const t of[D[i],i?'06:00–23:00':'zəngdə dəqiqləşdirin']){const x=document.createElement('span');x.textContent=t;l.append(x)}if(i==d)l.className='b';$('h').append(l)}
+for(let i=1,n=0;n<6;i++){const x=new Date(b.getTime()+i*864e5);if(x.getUTCDay()){n++;$('gun').add(new Option(D[x.getUTCDay()]+', '+String(x.getUTCDate()).padStart(2,'0')+'.'+String(x.getUTCMonth()+1).padStart(2,'0')))}}
+for(let i=7;i<22;i++)$('saat').add(new Option(String(i).padStart(2,'0')+':00'));$('saat').value='19:00';
+new IntersectionObserver(([e])=>$('bar').classList.toggle('on',!e.isIntersecting&&e.boundingClientRect.top<0)).observe($('f'));
+$('f').onsubmit=e=>{e.preventDefault();const a=$('ad').value.trim();if(!a){$('ok').textContent='Adınızı yazın.';$('ad').focus();return}
+$('ok').textContent='Zalın WhatsApp-ına belə mesaj gedəcək: “'+a+', '+$('gun').value+', '+$('saat').value+', '+$('pk').value+'”. Bu nümunədir, heç nə göndərilmədi.'};
+}
+</script></body></html>
